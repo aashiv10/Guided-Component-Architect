@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+.env
+*.pyc
+
+# Node / Next
+web/node_modules/
+web/.next/
+web/out/
+web/.env.local
+web/.env
+
+# Logs
+*.log
